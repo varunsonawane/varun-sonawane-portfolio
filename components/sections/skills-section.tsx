@@ -9,13 +9,13 @@ const skillCategories = [
   {
     title: "Cloud & Infrastructure",
     icon: Cloud,
-    skills: ["AWS", "Azure", "Docker", "Kubernetes", "Terraform", "CI/CD"],
+    skills: ["GCP", "AWS", "Azure", "Snowflake", "Databricks", "Docker", "CI/CD"],
     color: "text-blue-500",
   },
   {
-    title: "Data Engineering", 
+    title: "Data Engineering",
     icon: Database,
-    skills: ["SQL", "PostgreSQL", "MySQL", "MongoDB", "Redis", "Data Modeling"],
+    skills: ["SQL", "Python", "dbt", "BigQuery", "Data Modeling", "Medallion Architecture"],
     color: "text-green-500",
   },
   {
@@ -27,19 +27,19 @@ const skillCategories = [
   {
     title: "ML & LLMs",
     icon: Brain,
-    skills: ["Scikit-learn", "TensorFlow", "LangChain", "Prompt Engineering", "ReAct"],
+    skills: ["Claude", "Gemini", "RAG", "Prompt Engineering", "Embeddings", "Vertex AI"],
     color: "text-pink-500",
   },
   {
     title: "Big Data & ETL",
     icon: Server,
-    skills: ["Apache Airflow", "PySpark", "Spark", "Hadoop", "Batch Processing"],
+    skills: ["Datastream", "Apache Kafka", "PySpark", "Palantir Foundry", "ETL Pipelines", "Batch Processing"],
     color: "text-orange-500",
   },
   {
     title: "Visualization & Tools",
     icon: BarChart3,
-    skills: ["Power BI", "Tableau", "Git", "Linux", "VS Code", "System Design"],
+    skills: ["Power BI", "Tableau", "Plotly", "Dash", "Power Automate", "Git"],
     color: "text-cyan-500",
   },
 ]

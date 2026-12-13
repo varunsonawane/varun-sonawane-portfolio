@@ -5,12 +5,6 @@ import Image from "next/image"
 import { Button } from "@/components/ui/button"
 import { Github, Linkedin, Download, ExternalLink, Instagram } from "lucide-react"
 import { motion, useAnimation, useInView } from "framer-motion"
-import {
-  DropdownMenu,
-  DropdownMenuContent,
-  DropdownMenuItem,
-  DropdownMenuTrigger,
-} from "@/components/ui/dropdown-menu"
 
 export function HeroSection() {
   const [mounted, setMounted] = useState(false)
@@ -205,9 +199,9 @@ export function HeroSection() {
               transition={{ duration: 0.6, delay: 0.5 }}
               className="text-xl lg:text-2xl text-muted-foreground leading-relaxed max-w-3xl lg:max-w-4xl"
             >
-              Master's student at Indiana University Bloomington, passionate about Data Engineering, Software Development, Cloud Computing,
-              and Machine Learning. I build scalable data pipelines and turn complex data challenges into elegant
-              engineering solutions.
+              Applied AI & Analytics Co-op at SharkNinja, passionate about Data Engineering, Applied AI, Cloud Computing,
+              and Machine Learning. I build scalable data pipelines and turn complex data challenges into practical,
+              production-ready solutions. Indiana University Bloomington M.S. in Computer Science graduate.
             </motion.p>
 
             <motion.div
@@ -306,30 +300,17 @@ export function HeroSection() {
 
               {/* Resume */}
               <div>
-                <DropdownMenu>
-                  <DropdownMenuTrigger asChild>
-                    <Button
-                      variant="outline"
-                      size="lg"
-                      className="hover:bg-primary/20 hover:text-foreground hover:border-primary hover:shadow-xl hover:shadow-primary/20 transition-all duration-300 backdrop-blur-sm h-12 lg:h-14 px-6 lg:px-8 text-base lg:text-lg hover:scale-105 active:scale-95"
-                    >
-                      <Download className="mr-3 h-5 w-5 lg:h-6 lg:w-6 transition-transform duration-300 group-hover:animate-bounce" />
-                      <span className="font-medium">Resume</span>
-                    </Button>
-                  </DropdownMenuTrigger>
-                  <DropdownMenuContent align="end" className="w-56 bg-background/95 backdrop-blur-md border-border/50">
-                    <DropdownMenuItem asChild className="cursor-pointer hover:bg-primary/10">
-                      <a href="/resumes/Software_Resume.pdf" target="_blank" rel="noopener noreferrer" className="flex items-center">
-                        <span className="font-medium">Software & AI Resume</span>
-                      </a>
-                    </DropdownMenuItem>
-                    <DropdownMenuItem asChild className="cursor-pointer hover:bg-primary/10">
-                      <a href="/resumes/Data_Engineering_Resume.pdf" target="_blank" rel="noopener noreferrer" className="flex items-center">
-                        <span className="font-medium">Data Engineering Resume</span>
-                      </a>
-                    </DropdownMenuItem>
-                  </DropdownMenuContent>
-                </DropdownMenu>
+                <Button
+                  variant="outline"
+                  size="lg"
+                  className="hover:bg-primary/20 hover:text-foreground hover:border-primary hover:shadow-xl hover:shadow-primary/20 transition-all duration-300 backdrop-blur-sm h-12 lg:h-14 px-6 lg:px-8 text-base lg:text-lg"
+                  asChild
+                >
+                  <a href="/resumes/Resume.pdf" target="_blank" rel="noopener noreferrer" className="flex items-center">
+                    <Download className="mr-3 h-5 w-5 lg:h-6 lg:w-6 transition-transform duration-300 group-hover:animate-bounce" />
+                    <span className="font-medium">Resume</span>
+                  </a>
+                </Button>
               </div>
             </motion.div>
 

@@ -43,7 +43,7 @@ export function AboutSection() {
         >
           <h2 className="text-3xl md:text-4xl lg:text-5xl font-bold text-foreground mb-4 lg:mb-6">About Me</h2>
           <p className="text-muted-foreground text-lg lg:text-xl max-w-2xl lg:max-w-3xl mx-auto">
-            My journey from curiosity to scalable engineering
+            Building reliable data and AI products from the ground up
           </p>
         </motion.div>
 
@@ -68,7 +68,7 @@ export function AboutSection() {
               >
                 I started with a B.E. in Information Technology from
                 <span className="text-foreground font-medium hover:text-primary transition-colors duration-200"> Savitribai Phule Pune University</span>, graduating with honors and a specialization in Data Science. Now I’m finishing my Master’s in Computer Science at
-                <span className="text-foreground font-medium hover:text-primary transition-colors duration-200"> Indiana University Bloomington</span> (GPA 3.86/4.0), with coursework in Cloud Computing, Advanced Databases, and Applied Machine Learning.
+                <span className="text-foreground font-medium hover:text-primary transition-colors duration-200"> Indiana University Bloomington</span>, where I graduated with a 3.9/4.0 GPA. My work combines cloud data engineering, applied AI, and product-focused software development.
               </motion.p>
 
               <motion.p
@@ -76,7 +76,7 @@ export function AboutSection() {
                 whileHover={{ x: 5 }}
                 transition={{ duration: 0.2 }}
               >
-                My work sits at the intersection of data engineering and cloud architecture. I build pipelines that move millions of records, warehouses on Medallion Architecture, and AI systems that actually ship. From my first SQL query to deploying RAG pipelines on Vertex AI, the through line has been the same: turn a hard problem into something that scales.
+                At SharkNinja, I work across Snowflake, dbt, Palantir Foundry, and Power BI to diagnose POS data issues, improve data quality, and support AI-enabled retail decisions. I have also built CDC and medallion-architecture pipelines on GCP, production RAG workflows, and self-service data dashboards.
               </motion.p>
 
               <motion.p
@@ -84,7 +84,7 @@ export function AboutSection() {
                 whileHover={{ x: 5 }}
                 transition={{ duration: 0.2 }}
               >
-                Outside coursework, I’ve competed in and won hackathons, built full-stack data products with real teams, and picked up AWS and Azure certifications along the way. I’m at my best when the problem is messy and the solution has to be clean.
+                I enjoy turning complex, imperfect data into clear insights and dependable systems. Alongside hands-on engineering, I support students as an associate instructor and continue building solutions with Python, SQL, cloud platforms, and modern AI tools.
               </motion.p>
             </motion.div>
 
@@ -105,13 +105,14 @@ export function AboutSection() {
                     <h3 className="text-xl font-semibold text-foreground">Current Focus</h3>
                   </div>
                   <div className="flex flex-wrap gap-2">
-                    <Badge variant="secondary" className="hover:bg-primary/20 hover:text-primary hover:scale-105 transition-all duration-200 cursor-pointer">Software Development</Badge>
-                    <Badge variant="secondary" className="hover:bg-primary/20 hover:text-primary hover:scale-105 transition-all duration-200 cursor-pointer">Data Science</Badge>
-                    <Badge variant="secondary" className="hover:bg-primary/20 hover:text-primary hover:scale-105 transition-all duration-200 cursor-pointer">Cloud Computing</Badge>
-                    <Badge variant="secondary" className="hover:bg-primary/20 hover:text-primary hover:scale-105 transition-all duration-200 cursor-pointer">Advanced Databases</Badge>
-                    <Badge variant="secondary" className="hover:bg-primary/20 hover:text-primary hover:scale-105 transition-all duration-200 cursor-pointer">Applied Machine Learning</Badge>
+                    <Badge variant="secondary" className="hover:bg-primary/20 hover:text-primary hover:scale-105 transition-all duration-200 cursor-pointer">Applied AI</Badge>
                     <Badge variant="secondary" className="hover:bg-primary/20 hover:text-primary hover:scale-105 transition-all duration-200 cursor-pointer">Data Engineering</Badge>
-                    <Badge variant="secondary" className="hover:bg-primary/20 hover:text-primary hover:scale-105 transition-all duration-200 cursor-pointer">System Design</Badge>
+                    <Badge variant="secondary" className="hover:bg-primary/20 hover:text-primary hover:scale-105 transition-all duration-200 cursor-pointer">Snowflake & dbt</Badge>
+                    <Badge variant="secondary" className="hover:bg-primary/20 hover:text-primary hover:scale-105 transition-all duration-200 cursor-pointer">Cloud Data Platforms</Badge>
+                    <Badge variant="secondary" className="hover:bg-primary/20 hover:text-primary hover:scale-105 transition-all duration-200 cursor-pointer">Generative AI</Badge>
+                    <Badge variant="secondary" className="hover:bg-primary/20 hover:text-primary hover:scale-105 transition-all duration-200 cursor-pointer">Data Quality</Badge>
+                    <Badge variant="secondary" className="hover:bg-primary/20 hover:text-primary hover:scale-105 transition-all duration-200 cursor-pointer">Analytics Engineering</Badge>
+                    <Badge variant="secondary" className="hover:bg-primary/20 hover:text-primary hover:scale-105 transition-all duration-200 cursor-pointer">Software Development</Badge>
                   </div>
                 </CardContent>
               </Card>
@@ -194,7 +195,7 @@ export function AboutSection() {
                     <div>
                       <h4 className="font-medium text-foreground">Master of Science in Computer Science</h4>
                       <p className="text-muted-foreground">Indiana University, Bloomington</p>
-                      <p className="text-sm text-muted-foreground">Aug 2024 - May 2026 • GPA: 3.86/4.0</p>
+                      <p className="text-sm text-muted-foreground">Aug 2024 - May 2026 • GPA: 3.9/4.0</p>
                     </div>
                     <div>
                       <h4 className="font-medium text-foreground">Bachelor of Engineering in Information Technology</h4>
@@ -257,6 +258,15 @@ export function AboutSection() {
                           Verify
                         </Button>
                       </div>
+                    </div>
+                    <div className="flex justify-between items-start gap-4">
+                      <div className="flex-1">
+                        <h4 className="font-medium text-foreground">Databricks Fundamentals</h4>
+                        <p className="text-sm text-muted-foreground">Certification</p>
+                      </div>
+                      <Badge variant="outline" className="text-xs flex-shrink-0">
+                        Certified
+                      </Badge>
                     </div>
                   </div>
                 </CardContent>
